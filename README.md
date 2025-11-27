@@ -1,4 +1,4 @@
-# uAgent Marketplace Management
+# uAgent Marketplace App
 
 This repository implements a **Marketplace Management system** using four agents:
 
@@ -59,4 +59,5 @@ python Agentcode.py
 
 ## Flask Frontend Project
 1. Install Requirements.txt
+
 2. Run boa_agent.py, mba_agent.py and ivm_agent.py before running App.py
